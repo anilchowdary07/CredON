@@ -1,0 +1,25 @@
+sender,receiver,amount,date,transaction_type
+ABC Steel Pvt Ltd,XYZ Trading Co,5000000,2024-04-05,trade_payment
+XYZ Trading Co,Omega Metals Ltd,4800000,2024-04-06,trade_payment
+Omega Metals Ltd,Alpha Resources,4700000,2024-04-07,trade_payment
+Alpha Resources,ABC Steel Pvt Ltd,4500000,2024-04-09,trade_payment
+ABC Steel Pvt Ltd,Beta Alloys Ltd,3200000,2024-04-12,trade_payment
+Gamma Commodities,ABC Steel Pvt Ltd,8500000,2024-04-15,customer_payment
+Tata Steel Ltd,ABC Steel Pvt Ltd,12000000,2024-04-10,customer_payment
+ABC Steel Pvt Ltd,Aryan Ores Ltd,3200000,2024-04-05,supplier_payment
+JSW Steel Ltd,ABC Steel Pvt Ltd,14500000,2024-05-12,customer_payment
+ABC Steel Pvt Ltd,NMDC Ltd,4800000,2024-05-05,supplier_payment
+SAIL,ABC Steel Pvt Ltd,10500000,2024-06-03,customer_payment
+ABC Steel Pvt Ltd,Rashmi Metaliks,4200000,2024-06-06,supplier_payment
+Delta Metals,XYZ Trading Co,2500000,2024-05-10,trade_payment
+XYZ Trading Co,Epsilon Alloys,2400000,2024-05-11,trade_payment
+Epsilon Alloys,Delta Metals,2300000,2024-05-14,trade_payment
+Vizag Steel,ABC Steel Pvt Ltd,13400000,2024-07-02,customer_payment
+ABC Steel Pvt Ltd,Aryan Ores Ltd,4100000,2024-07-05,supplier_payment
+Uttam Steel,ABC Steel Pvt Ltd,12600000,2024-07-22,customer_payment
+ABC Steel Pvt Ltd,Rashmi Metaliks,6200000,2024-07-25,supplier_payment
+Bhushan Steel,ABC Steel Pvt Ltd,12800000,2024-09-03,customer_payment
+ABC Steel Pvt Ltd,NMDC Ltd,6100000,2024-09-25,supplier_payment
+ABC Steel Pvt Ltd,XYZ Trading Co,1500000,2024-08-15,trade_payment
+XYZ Trading Co,Omega Metals Ltd,1400000,2024-08-16,trade_payment
+Omega Metals Ltd,ABC Steel Pvt Ltd,1350000,2024-08-20,trade_payment

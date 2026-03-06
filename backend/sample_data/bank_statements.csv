@@ -1,0 +1,57 @@
+date,description,debit,credit,balance,type
+2024-04-01,Opening Balance,,,52000000,balance
+2024-04-03,Customer Payment - Tata Steel,0,8500000,60500000,credit
+2024-04-05,Supplier Payment - Aryan Ores,3200000,0,57300000,debit
+2024-04-08,Salary Disbursement,2800000,0,54500000,debit
+2024-04-10,Customer Payment - JSW Steel,0,12000000,66500000,credit
+2024-04-12,GST Payment,4365000,0,62135000,debit
+2024-04-15,Customer Payment - SAIL,0,9800000,71935000,credit
+2024-04-18,Loan EMI,1850000,0,70085000,debit
+2024-04-20,Electricity Bill,450000,0,69635000,debit
+2024-04-22,Customer Payment - Vizag Steel,0,7200000,76835000,credit
+2024-04-25,Supplier Payment - Rashmi Metaliks,5100000,0,71735000,debit
+2024-04-28,Miscellaneous Expenses,180000,0,71555000,debit
+2024-05-02,Customer Payment - Tata Steel,0,9100000,80655000,credit
+2024-05-05,Supplier Payment - NMDC,4800000,0,75855000,debit
+2024-05-08,Salary Disbursement,2900000,0,72955000,debit
+2024-05-12,Customer Payment - JSW Steel,0,14500000,87455000,credit
+2024-05-15,GST Payment,4608000,0,82847000,debit
+2024-05-18,Customer Payment - Bhushan Steel,0,8200000,91047000,credit
+2024-05-20,Loan EMI,1850000,0,89197000,debit
+2024-05-22,Supplier Payment - Aryan Ores,3800000,0,85397000,debit
+2024-05-25,Interest Income,0,320000,85717000,credit
+2024-05-28,Insurance Premium,920000,0,84797000,debit
+2024-06-03,Customer Payment - SAIL,0,10500000,95297000,credit
+2024-06-06,Supplier Payment - Rashmi Metaliks,4200000,0,91097000,debit
+2024-06-10,Salary Disbursement,2900000,0,88197000,debit
+2024-06-14,Customer Payment - Tata Steel,0,11200000,99397000,credit
+2024-06-18,GST Payment,4302000,0,95095000,debit
+2024-06-20,Loan EMI,1850000,0,93245000,debit
+2024-06-22,Supplier Payment - NMDC,5600000,0,87645000,debit
+2024-06-25,Customer Payment - JSW Steel,0,8100000,95745000,credit
+2024-06-28,Professional Fees,350000,0,95395000,debit
+2024-07-02,Customer Payment - Vizag Steel,0,13400000,108795000,credit
+2024-07-05,Supplier Payment - Aryan Ores,4100000,0,104695000,debit
+2024-07-08,Salary Disbursement,3100000,0,101595000,debit
+2024-07-12,Customer Payment - SAIL,0,9800000,111395000,credit
+2024-07-15,GST Payment,4779000,0,106616000,debit
+2024-07-18,Loan EMI,1850000,0,104766000,debit
+2024-07-22,Customer Payment - Uttam Steel,0,12600000,117366000,credit
+2024-07-25,Supplier Payment - Rashmi Metaliks,6200000,0,111166000,debit
+2024-07-28,Maintenance Expenses,280000,0,110886000,debit
+2024-08-02,Customer Payment - Tata Steel,0,10200000,121086000,credit
+2024-08-06,Supplier Payment - NMDC,5100000,0,115986000,debit
+2024-08-08,Salary Disbursement,3100000,0,112886000,debit
+2024-08-14,GST Payment,4464000,0,108422000,debit
+2024-08-16,Customer Payment - JSW Steel,0,9800000,118222000,credit
+2024-08-20,Loan EMI,1850000,0,116372000,debit
+2024-08-22,Supplier Payment - Aryan Ores,4500000,0,111872000,debit
+2024-08-28,Customer Payment - SAIL,0,7600000,119472000,credit
+2024-09-03,Customer Payment - Bhushan Steel,0,12800000,132272000,credit
+2024-09-06,Supplier Payment - Rashmi Metaliks,5800000,0,126472000,debit
+2024-09-10,GST Payment,4950000,0,121522000,debit
+2024-09-12,Salary Disbursement,3200000,0,118322000,debit
+2024-09-16,Loan EMI,1850000,0,116472000,debit
+2024-09-20,Customer Payment - Vizag Steel,0,14200000,130672000,credit
+2024-09-25,Supplier Payment - NMDC,6100000,0,124572000,debit
+2024-09-28,Advance Tax,8500000,0,116072000,debit
